@@ -87,8 +87,6 @@ ai-web-research-agent-mcp/
 └── README.md
 ```
 
-The actual `.env` file is intentionally excluded from the repository because it contains the Tavily API key.
-
 ## Prerequisites
 
 Install or configure the following:
@@ -213,8 +211,6 @@ The application can work with the following Tavily capabilities when they are av
 - **Research:** Perform more extensive research tasks.
 
 Tool availability and input parameters depend on the remote MCP server's currently exposed tool definitions.
-
-The current implementation does not use a separate hardcoded tool allowlist. All tools discovered from the connected server are made available to the model.
 
 ## Agent Execution
 
